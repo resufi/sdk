@@ -47,12 +47,12 @@ export type Index = {
 
 /** Deployed one-click profiles. */
 export const PROFILES: Profile[] = [
-	profile("base-nvda-conservative", "base", "0x0a2794FB6cB5091F2666A736782AF39e7F14Ca27", "Conservative · NVDA", "0xb20000000000000000000078ee7ce2fE4908108C", "NVDA", 8, [10, 20, 70]),
-	profile("base-nvda-balanced", "base", "0x4Fa0650e8B34f822c32F23e45D14dA0d25ae2961", "Balanced · NVDA", "0xb20000000000000000000078ee7ce2fE4908108C", "NVDA", 8, [20, 30, 50]),
-	profile("base-nvda-aggressive", "base", "0x511Ff9759f8a9e76840D8c558E7eaE4c5Dc4CB46", "Aggressive · NVDA", "0xb20000000000000000000078ee7ce2fE4908108C", "NVDA", 8, [50, 30, 20]),
-	profile("base-msft-conservative", "base", "0xC090361274Da6120E0694F3E992948B8A3081450", "Conservative · MSFT", "0xB200000000000000000000Ab99cFa739E253872B", "MSFT", 8, [10, 20, 70]),
-	profile("base-msft-balanced", "base", "0x4e0376EB0740867E18fC28429db64329D30f7388", "Balanced · MSFT", "0xB200000000000000000000Ab99cFa739E253872B", "MSFT", 8, [20, 30, 50]),
-	profile("base-msft-aggressive", "base", "0xC142f0105438456Dc78f9f3ca7E849A82099b950", "Aggressive · MSFT", "0xB200000000000000000000Ab99cFa739E253872B", "MSFT", 8, [50, 30, 20]),
+	profile("base-nvda-conservative", "base", "0x1ff1d6c5dc7bbf526eba94830715fd53eeada742", "Conservative · NVDA", "0xb20000000000000000000078ee7ce2fE4908108C", "NVDA", 8, [10, 20, 70]),
+	profile("base-nvda-balanced", "base", "0xb3a3da638a8c8b22029b5cbc4692ae1ebf74d2e8", "Balanced · NVDA", "0xb20000000000000000000078ee7ce2fE4908108C", "NVDA", 8, [20, 30, 50]),
+	profile("base-nvda-aggressive", "base", "0x781986abc2750c8d09df1a993eba4aaad2a05b5c", "Aggressive · NVDA", "0xb20000000000000000000078ee7ce2fE4908108C", "NVDA", 8, [50, 30, 20]),
+	profile("base-msft-conservative", "base", "0xa5624c9304c35a03c1a145f5cba3c78253878c03", "Conservative · MSFT", "0xB200000000000000000000Ab99cFa739E253872B", "MSFT", 8, [10, 20, 70]),
+	profile("base-msft-balanced", "base", "0x4da2828f8fa7d3381daa4c3e626249a4f284750f", "Balanced · MSFT", "0xB200000000000000000000Ab99cFa739E253872B", "MSFT", 8, [20, 30, 50]),
+	profile("base-msft-aggressive", "base", "0xb9e2fa6e6cfcb2ade087b6574ee30a2516501c53", "Aggressive · MSFT", "0xB200000000000000000000Ab99cFa739E253872B", "MSFT", 8, [50, 30, 20]),
 ];
 
 /** Deployed index baskets. */
@@ -61,7 +61,7 @@ export const INDEXES: Index[] = [
 		id: "base-shield",
 		kind: "index",
 		chain: "base",
-		address: "0x3e872608AeB03ed640f052Ee4c7d2Bd192A6ec19",
+		address: "0xf7C26f2f281B48B6FBD148C0394f0528Ca304914",
 		symbol: "rSHLD",
 		label: "Shield Index · MSFT + NVDA",
 		legs: [
